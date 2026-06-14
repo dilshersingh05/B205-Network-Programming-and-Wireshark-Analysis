@@ -1,0 +1,57 @@
+2026-06-09 15:57:48 Server started on 127.0.0.1:5000
+2026-06-09 15:57:57 Alice connected from ('127.0.0.1', 64382)
+2026-06-09 15:57:57 Alice joined General
+2026-06-11 11:51:37 Server started on 127.0.0.1:5000
+2026-06-11 11:51:53 Alice connected from ('127.0.0.1', 64868)
+2026-06-11 11:51:53 Alice joined General
+2026-06-11 11:52:04 Alice in General: /hrlp
+2026-06-11 11:52:37 BOB connected from ('127.0.0.1', 65469)
+2026-06-11 11:52:37 BOB joined General
+2026-06-11 11:52:44 BOB in General: Hello
+2026-06-11 11:52:52 Alice in General: HI
+2026-06-11 11:53:10 BOB in General: Lets Join Study room
+2026-06-11 12:15:24 Alice created room Project
+2026-06-11 12:17:45 Server started on 127.0.0.1:5000
+2026-06-11 12:17:56 Alice connected from ('127.0.0.1', 50799)
+2026-06-11 12:17:56 Alice joined General
+2026-06-11 12:18:03 BOB connected from ('127.0.0.1', 50833)
+2026-06-11 12:18:03 BOB joined General
+2026-06-11 12:18:15 Alice left General
+2026-06-11 12:18:15 Alice joined Study
+2026-06-11 12:18:39 Alice invited BOB to Study
+2026-06-11 12:19:00 Charlee connected from ('127.0.0.1', 51570)
+2026-06-11 12:19:00 Charlee joined General
+2026-06-11 12:19:52 BOB left General
+2026-06-11 12:19:52 BOB joined Study
+2026-06-11 12:20:43 Alice in Study: Hello Study Room
+2026-06-13 17:09:11 Server started on 127.0.0.1:5000
+2026-06-13 17:09:20 Alice connected from ('127.0.0.1', 64111)
+2026-06-13 17:09:20 Alice joined General
+2026-06-13 17:09:29 BOB connected from ('127.0.0.1', 64112)
+2026-06-13 17:09:29 BOB joined General
+2026-06-13 17:10:04 Charlie connected from ('127.0.0.1', 64127)
+2026-06-13 17:10:04 Charlie joined General
+2026-06-13 17:10:19 Alice created room ProjectRoom
+2026-06-13 17:10:26 Alice left General
+2026-06-13 17:10:26 Alice joined ProjectRoom
+2026-06-13 17:10:43 BOB in General: HI
+2026-06-13 17:10:53 Alice invited BOB to ProjectRoom
+2026-06-14 10:45:48 Server started on 127.0.0.1:5000
+2026-06-14 10:46:10 Alice connected from ('127.0.0.1', 50832)
+2026-06-14 10:46:10 Alice joined General
+2026-06-14 10:46:23 Bob connected from ('127.0.0.1', 50834)
+2026-06-14 10:46:23 Bob joined General
+2026-06-14 10:46:38 Charlie connected from ('127.0.0.1', 50837)
+2026-06-14 10:46:38 Charlie joined General
+2026-06-14 10:46:50 Alice in General: HI
+2026-06-14 10:46:56 Bob in General: Hello
+2026-06-14 10:47:00 Charlie in General: OKH
+2026-06-14 10:48:33 Alice in General: / create study
+2026-06-14 10:48:58 Alice left General
+2026-06-14 10:48:58 Alice joined Study
+2026-06-14 10:49:23 Alice invited Charlie to Study
+2026-06-14 10:49:35 Charlie left General
+2026-06-14 10:49:35 Charlie joined Study
+2026-06-14 10:49:40 Bob in General: HI
+2026-06-14 10:49:44 Alice in Study: Hello
+2026-06-14 10:49:53 Charlie in Study: Yes Br I Joined
